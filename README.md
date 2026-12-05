@@ -20,6 +20,16 @@ Users can select a location, choose a building, select the required BHK configur
 
 The project combines Python, Flask, Pandas, HTML, CSS, and JavaScript to demonstrate data handling and web application development.
 
+📸 Application Screenshots
+
+1. Home Page
+
+"Home Page" (Images/Screenshot_2026_1205_150222.png)
+
+2. Result Page
+
+"Result Page" (Images/Screenshot_2026_1205_150240.png)
+
 ---
 
 🎯 Project Objectives
