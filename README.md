@@ -1,5 +1,4 @@
-
-##🏠 House Price Prediction using Machine Learning
+🏠 House Price Prediction using Machine Learning
 
 <p align="center">
   <b>A Python-based property price estimation web application using Flask and housing dataset analysis.</b>
@@ -107,6 +106,65 @@ File Description
             v
       Result Display
 
+🚀 Installation and Setup
+
+Follow these steps to run the project locally.
+
+1. Clone the Repository
+
+git clone https://github.com/mangesh587/House-Price-Predictor-using-ML.git
+
+2. Navigate to the Project Directory
+
+cd House-Price-Predictor-using-ML
+
+3. Create a Virtual Environment
+
+python -m venv venv
+
+4. Activate the Virtual Environment
+
+Windows:
+
+venv\Scripts\activate
+
+Linux / macOS:
+
+source venv/bin/activate
+
+5. Install Dependencies
+
+pip install -r requirements.txt
+
+6. Run the Application
+
+python main.py
+
+7. Open in Browser
+
+Visit:
+
+http://127.0.0.1:5000
+
+📊 Dataset Information
+
+The project uses a CSV dataset containing residential property information.
+
+Feature| Description
+Building_Name| Name of the residential building
+Carpet_Area| Property carpet area
+BHK| Number of bedrooms, hall and kitchen
+Floor_Number| Property floor number
+Location| Property location
+Furnished| Furnishing information
+Type| Property type
+Bathrooms| Number of bathrooms
+Parking| Parking availability
+Lift| Lift availability
+Railway_Station-KM| Distance from railway station
+Price| Property market price
+Available_for_Rent| Rental availability
+Rented_Price| Rental price
 
 🔮 Future Enhancements
 
@@ -118,6 +176,9 @@ File Description
 - Improve the user interface and mobile responsiveness.
 - Deploy the application on a cloud platform.
 
+⚠️ Implementation Note
+
+The current Flask application retrieves property prices and rental details from the CSV dataset. Although a "model.pkl" file is included in the repository, the current "main.py" does not load it for prediction. Integrating the trained model into the application is a potential enhancement.
 
 👨‍💻 Author
 
