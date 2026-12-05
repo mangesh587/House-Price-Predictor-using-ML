@@ -23,13 +23,14 @@ The project combines Python, Flask, Pandas, HTML, CSS, and JavaScript to demonst
 📸 Application Screenshots
 
 1. Home Page
-
-"Home Page" (Images/Screenshot_2026_1205_150222.png)
+<p align="center">
+  <img src="./Images/Screenshot_2026_1205_150222.png" alt="House Price Predictor Homepage" width="85%">
+</p>
 
 2. Result Page
-
-"Result Page" (Images/Screenshot_2026_1205_150240.png)
-
+<p align="center">
+  <img src="./Images/Screenshot_2026_1205_150240.png" alt="House Price Prediction Result" width="85%">
+</p>
 ---
 
 🎯 Project Objectives
@@ -152,8 +153,3 @@ Mangesh Kanse
 
 ---
 
-<p align="center">
-  ⭐ If you find this project interesting, consider giving it a star!
-</p><p align="center">
-  Made with Python and Flask by Mangesh Kanse
-</p>
